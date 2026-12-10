@@ -1,0 +1,172 @@
+{
+  "schemaVersion": "1.0",
+  "previewStage": 1,
+  "generatedAt": "2026-11-06",
+  "records": [
+    {
+      "recordId": "nadre:24861",
+      "category": "completed_research",
+      "recordSubtype": "thesis_degree_unspecified",
+      "verificationStatus": "PENDING_VERIFICATION",
+      "title": "EFFECT OF WORKING ENVIRONMENT ON EMPLOYEES' JOB PERFORMANCE: IN THE CASE OF MEKDELA AMBA UNIVERSITY MEKANESELAM CAMPUS",
+      "authors": [
+        {
+          "name": "ZEBENE GETANEH",
+          "affiliations": ["Mekdela Amba University"]
+        }
+      ],
+      "abstract": "This research is set out to find the effect of the working environment on employee's job performance in the case of Mekdela Amba University, Mekaneselam Campus, Ethiopia. The working environment parameters used are Physical working environment, Workload, Reward, Training, and Working from Home (WFH). The research used a quantitative research approach and an explanatory research design to explain the effect of independent variables on the dependent variable. Descriptive analysis was also used to describe the characteristics of the data, produce meaningful analysis, and make conclusions. To analyze the collected data, a statistical tool called SPSS version 27 was used. The type of sampling technique used is a stratified random sampling method. Therefore, from a population of 313 employees, a sample size of 176 was taken. From this sample size, 175 correct responses were collected for analysis, making the response rate 99.4%. The findings of the research revealed that the physical working environment, workload, reward, and training have a positive and statistically significant effect on employee performance. Contrarily, work from home (WFH) presented a statistically insignificant effect. From the regression analysis, it was found that Training has the highest impact on job performance, followed by workload, physical environment, and reward system. Based on the findings, recommendations were made for the management that it will benefit the institution to modernize and refurbish the physical environment on a continuous basis to make employees more productive and innovative. Workloads need to be managed well to avoid pushing employees beyond their limits. Since employees are satisfied with the training and reward schemes, the university will benefit by exploring new ways of providing different kinds of training and maintaining a fair reward system to boost the efficiency of its employees.",
+      "keywords": [
+        "Job Performance",
+        "Working Environment",
+        "Training",
+        "Reward, workload",
+        "work from home"
+      ],
+      "repositoryRecordDate": "2026-04-03",
+      "researchStartDate": null,
+      "completionDate": null,
+      "fundingSource": null,
+      "doi": "10.20372/nadre:24861",
+      "doiUrlAsReportedByRepository": "https://handle.test.datacite.org/10.20372/nadre:24861",
+      "sourceUrl": "https://nadre.ethernet.edu.et/records/24861",
+      "sourceApiUrl": "https://nadre.ethernet.edu.et/api/records/24861",
+      "documentUrl": "https://nadre.ethernet.edu.et/api/records/24861/files/ZEBENE%20GETANEH%20-%20Thesis%20-%20Final.pdf/content",
+      "sourceIdentifiers": {
+        "nadreRecordId": "24861",
+        "communityId": "mau-community"
+      },
+      "college": null,
+      "department": null,
+      "campus": null,
+      "importedAt": null,
+      "createdAt": null,
+      "updatedAt": null,
+      "verificationEvidence": "NADRE's published record identifies the resource as a Thesis (publication/dissertation), names the creator, lists Mekdela Amba University as the creator affiliation and community, and provides an abstract, keywords, and a final-thesis PDF. The title mentions Mekaneselam Campus but no campus affiliation field is supplied.",
+      "pendingReasons": [
+        "The repository DOI URL uses handle.test.datacite.org, a non-production-looking resolver, and did not yield an independently resolving DOI in this check.",
+        "The repository does not state the thesis degree level or completion date; do not infer either from the upload date or filename.",
+        "Research Directorate confirmation is needed before treating this student thesis as an official completed institutional research record."
+      ]
+    },
+    {
+      "recordId": "nadre:24863",
+      "category": "completed_research",
+      "recordSubtype": "thesis_degree_unspecified",
+      "verificationStatus": "PENDING_VERIFICATION",
+      "title": "DETERMINANTS OF EMPLOYEE COMMITMENT IN THE PUBLIC HEALTH SECTOR: THE CASE OF MEKANE SELAM GENERAL HOSPITAL",
+      "authors": [
+        {
+          "name": "ZEYNEBA AYALEW",
+          "affiliations": ["Mekdela Amba University"]
+        }
+      ],
+      "abstract": "This quantitative study, utilizing an explanatory research design, investigated the key factors influencing employee commitment in the public health sector, focusing on Mekane Selam General Hospital. Data was collected from e total populations of 289 employees sample of 160 employees using simple random sampling techniques and analyzed using descriptive and inferential statistics, including Pearson correlation and regression analysis, through SPSS v.27. The Pearson correlation analysis revealed that the dependent variable (employee commitment) had a strongly positive correlation with the independent variables of career development (r=0.768), performance appraisal (r=0.652), and work place environment (r=0.680), while leadership style had a moderately positive correlation (r=0.594). This indicates that all the independent variables were significantly correlated with employee commitment in the studied health facilities. Furthermore, the Pearson correlation analysis result indicated that there is a significant and strongly positive correlation between the dependent variable and independent variables of career development (p<0.00), leadership style (p<0.00), working environment (p<0.00), and performance appraisal (p<0.00). Collectively, the four independent variables accounted for 75 % of the variance in employee commitment, with the remaining 25 % explained by other variables. The study recommends that the health sector should assess employee training needs, invest in capacity-building initiatives, and involve employees in the development of strategic plans to enhance their commitment. Additionally, the health sector should review and align their policies and practices related to career development, leadership style, working environment, and performance appraisal to create a more committed and engaged workforce.",
+      "keywords": [
+        "Employees Commitment",
+        "career development",
+        "leadership style",
+        "working environment",
+        "performance appraisal"
+      ],
+      "repositoryRecordDate": "2026-04-03",
+      "researchStartDate": null,
+      "completionDate": null,
+      "fundingSource": null,
+      "doi": "10.20372/nadre:24863",
+      "doiUrlAsReportedByRepository": "https://handle.test.datacite.org/10.20372/nadre:24863",
+      "sourceUrl": "https://nadre.ethernet.edu.et/records/24863",
+      "sourceApiUrl": "https://nadre.ethernet.edu.et/api/records/24863",
+      "documentUrl": "https://nadre.ethernet.edu.et/api/records/24863/files/ZEYNEBA%20AYALEW%20-%20Thesis%20-%20Final.pdf/content",
+      "sourceIdentifiers": {
+        "nadreRecordId": "24863",
+        "communityId": "mau-community"
+      },
+      "college": null,
+      "department": null,
+      "campus": null,
+      "importedAt": null,
+      "createdAt": null,
+      "updatedAt": null,
+      "verificationEvidence": "NADRE's published record identifies the resource as a Thesis (publication/dissertation), names the creator, lists Mekdela Amba University as the creator affiliation and community, and provides an abstract, keywords, and a final-thesis PDF. The research concerns Mekane Selam General Hospital; the record does not establish a university campus, college, or department.",
+      "pendingReasons": [
+        "The repository DOI URL uses handle.test.datacite.org, a non-production-looking resolver, and did not yield an independently resolving DOI in this check.",
+        "The repository does not state the thesis degree level or completion date; do not infer either from the upload date or filename.",
+        "Research Directorate confirmation is needed before treating this student thesis as an official completed institutional research record."
+      ]
+    },
+    {
+      "recordId": "doi:10.1186/s12870-026-09541-3",
+      "category": "publication",
+      "recordSubtype": "journal_article",
+      "verificationStatus": "PENDING_VERIFICATION",
+      "title": "Optimizing soil amendments for food barley: biochar, wood ash, and lime synergies on acidic clay loam soil in Northeastern Ethiopia",
+      "authors": [
+        {
+          "name": "Tadla Guadie",
+          "nameAsIndexedByOpenAlex": "Tadla Guadie Feleke",
+          "affiliations": ["Department of Natural Resources Management, College of Agriculture and Natural Resources, Mekdela Amba University, Tulu Awuliya, Gimba, Ethiopia"]
+        },
+        {
+          "name": "Birhanu Gebeyehu",
+          "orcid": "0000-0002-3675-9014",
+          "affiliations": ["Department of Plant Sciences, College of Agriculture and Natural Resources, Mekdela Amba University, Tulu Awuliya, Gimba, Ethiopia"]
+        },
+        {
+          "name": "Muleta Tufa",
+          "affiliations": ["Department of Natural Resource Management, College of Agriculture and Environmental Sciences, Haramaya University, Haramaya, Ethiopia"]
+        },
+        {
+          "name": "Said Ahmed",
+          "affiliations": ["Department of Plant Sciences, College of Agriculture and Natural Resources, Mekdela Amba University, Tulu Awuliya, Gimba, Ethiopia"]
+        }
+      ],
+      "journal": "BMC Plant Biology",
+      "publicationType": "journal-article",
+      "publicationDate": "2026-07-14",
+      "publicationYear": 2026,
+      "volume": "26",
+      "issue": "1",
+      "pages": null,
+      "articleNumber": "1722",
+      "doi": "10.1186/s12870-026-09541-3",
+      "issn": ["1471-2229"],
+      "abstract": "Soil acidity, characterized by aluminum toxicity and nutrient fixation, significantly limits food barley production in the Ethiopian highlands. This study evaluated the individual and combined effects of Biochar, wood ash, and lime on soil properties, barley yield, and economic returns in Legambo District. A field experiment was conducted using a 3 x 3 x 3 factorial arrangement in a randomized complete block design with three replications, testing Biochar (0, 5, 10 t ha-1), wood ash (0, 0.2855, 0.571 t ha-1), and lime (0, 5, 10 t ha-1). The integrated application significantly improved soil fertility, raising pH from 5.2 to 6.8 and increasing available phosphorus by 204.6%. The highest grain yield (4.31244 t ha-1) was achieved with the 10-0.571-10 treatment combination. However, partial budget analysis revealed that the 5-0.571-10 treatment provided the highest net benefit (368,668 ETB ha-1). In contrast, the 0-0.571-10 treatment emerged as the most economically efficient option, with a reported marginal rate of return of 791.71%. Consequently, the authors recommend an integrated soil fertility management approach combining biochar, wood ash, and lime.",
+      "keywords": [
+        "Acidic soil",
+        "Biochar",
+        "Food barley",
+        "Lime",
+        "Wood ash"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "publicationUrl": "https://link.springer.com/article/10.1186/s12870-026-09541-3",
+      "pdfUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13647506/pdf/12870_2026_Article_9541.pdf",
+      "sourceUrls": [
+        "https://api.crossref.org/works/10.1186/s12870-026-09541-3",
+        "https://api.openalex.org/works/W7168281231",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13647506/fullTextXML",
+        "https://link.springer.com/article/10.1186/s12870-026-09541-3"
+      ],
+      "sourceIdentifiers": {
+        "doi": "10.1186/s12870-026-09541-3",
+        "pmcid": "PMC13647506",
+        "pmid": "42449220",
+        "openAlexWorkId": "W7168281231",
+        "mauRor": "https://ror.org/02yxgb786"
+      },
+      "college": null,
+      "department": null,
+      "campus": null,
+      "fundingSource": "Mekdela Amba University",
+      "importedAt": null,
+      "createdAt": null,
+      "updatedAt": null,
+      "verificationEvidence": "Crossref confirms DOI, title, journal, publication date, volume, article number, publisher, and byline. Europe PMC full-text XML and OpenAlex confirm the record exists, include three Mekdela Amba University author affiliations, identify a Haramaya University co-author, and state that funding was provided by Mekdela Amba University. The PMC XML states the experimental site was a Mekdela Amba University research site in Legambo District.",
+      "pendingReasons": [
+        "The Springer publisher page redirects to an identity gateway in this environment; the article was inspected through the Europe PMC full-text XML and cross-checked against Crossref and OpenAlex.",
+        "The creator appears as Tadla Guadie in Crossref and the PMC byline, Tadla Guadie Feleke in OpenAlex, and Tadila Guadie in the PMC contribution note. Confirm the authoritative display name with the journal or Research Directorate before public display."
+      ]
+    }
+  ]
+}

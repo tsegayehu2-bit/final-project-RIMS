@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "1.0",
+  "preparedAt": "2026-11-08",
+  "recordType": "publication",
+  "records": [
+    {
+      "recordId": "doi:10.1186/s12870-026-09541-3",
+      "verificationStatus": "VERIFIED",
+      "title": "Optimizing soil amendments for food barley: biochar, wood ash, and lime synergies on acidic clay loam soil in Northeastern Ethiopia",
+      "authors": [
+        "Tadla Guadie",
+        "Birhanu Gebeyehu",
+        "Muleta Tufa",
+        "Said Ahmed"
+      ],
+      "authorAffiliationsAsReported": [
+        {
+          "author": "Tadla Guadie",
+          "affiliation": "Department of Natural Resources Management, College of Agriculture and Natural Resources, Mekdela Amba University, Tulu Awuliya, Gimba, Ethiopia"
+        },
+        {
+          "author": "Birhanu Gebeyehu",
+          "affiliation": "Department of Plant Sciences, College of Agriculture and Natural Resources, Mekdela Amba University, Tulu Awuliya, Gimba, Ethiopia"
+        },
+        {
+          "author": "Muleta Tufa",
+          "affiliation": "Department of Natural Resource Management, College of Agriculture and Environmental Sciences, Haramaya University, Haramaya, Ethiopia"
+        },
+        {
+          "author": "Said Ahmed",
+          "affiliation": "Department of Plant Sciences, College of Agriculture and Natural Resources, Mekdela Amba University, Tulu Awuliya, Gimba, Ethiopia"
+        }
+      ],
+      "type": "journal_article",
+      "year": 2026,
+      "publicationDate": "2026-07-14",
+      "journal": "BMC Plant Biology",
+      "publisher": "Springer Science and Business Media LLC",
+      "volume": "26",
+      "issue": "1",
+      "pages": null,
+      "articleNumber": "1722",
+      "doi": "10.1186/s12870-026-09541-3",
+      "issn": [
+        {
+          "value": "1471-2229",
+          "type": "electronic",
+          "sourceUrl": "https://api.crossref.org/works/10.1186/s12870-026-09541-3"
+        }
+      ],
+      "source": {
+        "originalPublisherUrl": "https://link.springer.com/article/10.1186/s12870-026-09541-3",
+        "fullTextSourceUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13647506/fullTextXML",
+        "crossrefUrl": "https://api.crossref.org/works/10.1186/s12870-026-09541-3",
+        "openAlexUrl": "https://api.openalex.org/works/W7168281231",
+        "fullTextPdfUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13647506/pdf/12870_2026_Article_9541.pdf"
+      },
+      "sourceIdentifiers": {
+        "doi": "10.1186/s12870-026-09541-3",
+        "pmcid": "PMC13647506",
+        "pmid": "42449220",
+        "openAlexWorkId": "W7168281231",
+        "mauRor": "https://ror.org/02yxgb786"
+      },
+      "verificationEvidence": "Crossref confirms the title, journal-article type, byline, DOI, publication date, volume, issue, article number, publisher, and electronic ISSN. The full-text article XML provides the author-affiliation links and explicitly names Mekdela Amba University for three byline authors; it lists the other author with Haramaya University. The experimental-site section also identifies a Mekdela Amba University research site. This verifies the publication record and its MAU connection without treating funding or a title mention alone as affiliation evidence.",
+      "sourceMetadataNote": "The article's author-contribution note spells the first and fourth author names as Tadila Guadie and Seid Ahmed, while the article byline and Crossref list Tadla Guadie and Said Ahmed. The published byline is preserved exactly; the variants are not silently merged into additional authors or aliases. Confirm preferred identity/display forms with the Directorate before alias normalization.",
+      "databaseImportPerformed": false
+    }
+  ]
+}

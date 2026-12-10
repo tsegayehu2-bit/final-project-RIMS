@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.0",
+  "previewStage": 1,
+  "generatedAt": "2026-11-06",
+  "records": [
+    {
+      "recordId": "doi:10.36253/jaeid-18344",
+      "category": "publication",
+      "recordSubtype": "journal_article",
+      "verificationStatus": "VERIFIED",
+      "title": "Structure and Farmers' Woody Species Preference in Parkland Agroforestry in Womberima District, West Gojjam Zone, Amhara Region, Ethiopia",
+      "authors": [
+        {
+          "name": "Esubalew Molla",
+          "affiliations": [
+            "Department of Forestry, Mekdela Amba University, South Wollo, Ethiopia"
+          ]
+        }
+      ],
+      "journal": "Journal of Agriculture and Environment for International Development (JAEID)",
+      "publicationType": "journal-article",
+      "publicationDate": "2026-06-29",
+      "publicationYear": 2026,
+      "volume": "120",
+      "issue": "1",
+      "pages": "99-122",
+      "doi": "10.36253/jaeid-18344",
+      "issn": [
+        {
+          "value": "1590-7198",
+          "type": "print",
+          "source": "OpenAlex"
+        },
+        {
+          "value": "2240-2802",
+          "type": "electronic",
+          "source": "Crossref"
+        }
+      ],
+      "abstract": "In this study, the structure and farmer preferences of woody species in parkland agroforestry systems in the Amhara Region of Ethiopia's Womberima district, West Gojjam Zone, are examined. A traditional land-use system that is important for preserving biodiversity, improving soil fertility, and sustaining rural livelihoods is parkland agroforestry. For this study, 129 households and 60 parkland agroforestry plots, with 30 plots in the lowland and 30 plots in the midland were taken for the data collection. Within each agro-ecological zone, plots were randomly located in farmers' fields, ensuring a minimum distance of 100 m between plots to avoid spatial autocorrelation. Woody species inventory was conducted using square plots measuring 50 m x 50 m. A total of 47 woody species identified which is belonging to 28 families with the most abundant being Fabaceae, Moraceae, and Myrtaceae. The lowland parkland agroforestry had a substantially higher species density than the midland, which had a somewhat larger basal area. In terms of frequency, density, and the Importance Value Index (IVI), Croton macrostachyus, Acacia abyssinica, Cordia africana, and Ficus vasta were some of the most ecologically and socially significant species. Farmers' preferences for woody species were assessed using a preference ranking and scoring method. Soil fertility improvement, crop compatibility, provision of fuelwood and timber, fodder value, shade provision and cultural and economic importance were the criteria for preference ranking. According to farmer preference rankings, Acacia abyssinica, Croton macrostachyus, Acacia nilotica, and Cordia africana were the most preferred species because of their multiple uses. The ecological drawbacks of species like Grevillea robusta and Eucalyptus, on the other hand, made them less popular. The study emphasizes that in order to improve sustainability and conservation outcomes, agroforestry development should be in line with farmers' preferences and local ecological conditions.",
+      "keywords": [
+        "Woody species",
+        "Preference",
+        "Womberima",
+        "Structure",
+        "Basal area"
+      ],
+      "publisher": "Firenze University Press",
+      "publicationUrl": "https://www.jaeid.it/index.php/jaeid/article/view/18344",
+      "pdfUrl": "https://www.jaeid.it/index.php/jaeid/article/download/18344/15087",
+      "sourceUrls": [
+        "https://www.jaeid.it/index.php/jaeid/article/view/18344",
+        "https://api.crossref.org/works/10.36253/jaeid-18344",
+        "https://api.openalex.org/works/W7166591169"
+      ],
+      "sourceIdentifiers": {
+        "doi": "10.36253/jaeid-18344",
+        "openAlexWorkId": "W7166591169",
+        "openAlexAuthorId": "A5046435653",
+        "ror": "https://ror.org/02yxgb786"
+      },
+      "college": null,
+      "department": "Department of Forestry",
+      "campus": null,
+      "fundingSource": null,
+      "importedAt": null,
+      "createdAt": null,
+      "updatedAt": null,
+      "verificationEvidence": "The publisher article page and Crossref DOI metadata agree on title, author, publication date, journal, volume, issue, pages, and DOI. OpenAlex links the author to Mekdela Amba University (ROR 02yxgb786) and supplies the Forestry affiliation. The source does not identify a campus or college."
+    }
+  ]
+}

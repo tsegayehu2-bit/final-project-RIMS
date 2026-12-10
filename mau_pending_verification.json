@@ -1,0 +1,119 @@
+{
+  "schemaVersion": "1.0",
+  "preparedAt": "2026-11-08",
+  "recordType": "unverified_research_candidate_or_discovery_lead",
+  "verificationStatus": "PENDING_VERIFICATION",
+  "records": [
+    {
+      "recordId": "nadre:24861",
+      "verificationStatus": "PENDING_VERIFICATION",
+      "title": "EFFECT OF WORKING ENVIRONMENT ON EMPLOYEES' JOB PERFORMANCE: IN THE CASE OF MEKDELA AMBA UNIVERSITY MEKANESELAM CAMPUS",
+      "authors": ["ZEBENE GETANEH"],
+      "researchType": "Thesis; degree level and formal thesis/dissertation classification unspecified by repository metadata",
+      "institutionalAffiliationEvidence": "The captured NADRE metadata lists Mekdela Amba University as the creator affiliation and the record is in the mau-community. The title also names Mekdela Amba University, Mekaneselam Campus, but no campus affiliation field is supplied.",
+      "year": null,
+      "repositoryRecordDate": "2026-04-03",
+      "researchStartDate": null,
+      "completionDate": null,
+      "repositoryId": "24861",
+      "doi": "10.20372/nadre:24861",
+      "doiResolverUrlAsReported": "https://handle.test.datacite.org/10.20372/nadre:24861",
+      "journalOrPublisher": null,
+      "sourceUrls": [
+        "https://nadre.ethernet.edu.et/records/24861",
+        "https://nadre.ethernet.edu.et/api/records/24861",
+        "https://nadre.ethernet.edu.et/api/records/24861/files/ZEBENE%20GETANEH%20-%20Thesis%20-%20Final.pdf/content",
+        "https://handle.test.datacite.org/10.20372/nadre:24861"
+      ],
+      "sourceIdentifiers": {
+        "nadreRecordId": "24861",
+        "communityId": "mau-community"
+      },
+      "pendingReasons": [
+        "The repository-reported DOI uses handle.test.datacite.org and was not independently resolved in the prior check; the current direct NADRE API request timed out.",
+        "Degree level, formal award classification, and research completion date are not provided; repository record date is not a completion date.",
+        "Directorate confirmation is required before cataloguing this student thesis as an official institutional research output."
+      ]
+    },
+    {
+      "recordId": "nadre:24863",
+      "verificationStatus": "PENDING_VERIFICATION",
+      "title": "DETERMINANTS OF EMPLOYEE COMMITMENT IN THE PUBLIC HEALTH SECTOR: THE CASE OF MEKANE SELAM GENERAL HOSPITAL",
+      "authors": ["ZEYNEBA AYALEW"],
+      "researchType": "Thesis; degree level and formal thesis/dissertation classification unspecified by repository metadata",
+      "institutionalAffiliationEvidence": "The captured NADRE metadata lists Mekdela Amba University as the creator affiliation and the record is in the mau-community. The work concerns Mekane Selam General Hospital; the record does not establish a university campus, college, or department.",
+      "year": null,
+      "repositoryRecordDate": "2026-04-03",
+      "researchStartDate": null,
+      "completionDate": null,
+      "repositoryId": "24863",
+      "doi": "10.20372/nadre:24863",
+      "doiResolverUrlAsReported": "https://handle.test.datacite.org/10.20372/nadre:24863",
+      "journalOrPublisher": null,
+      "sourceUrls": [
+        "https://nadre.ethernet.edu.et/records/24863",
+        "https://nadre.ethernet.edu.et/api/records/24863",
+        "https://nadre.ethernet.edu.et/api/records/24863/files/ZEYNEBA%20AYALEW%20-%20Thesis%20-%20Final.pdf/content",
+        "https://handle.test.datacite.org/10.20372/nadre:24863"
+      ],
+      "sourceIdentifiers": {
+        "nadreRecordId": "24863",
+        "communityId": "mau-community"
+      },
+      "pendingReasons": [
+        "The repository-reported DOI uses handle.test.datacite.org and was not independently resolved in the prior check; the current direct NADRE API request timed out.",
+        "Degree level, formal award classification, and research completion date are not provided; repository record date is not a completion date.",
+        "The Directorate must determine whether this hospital-focused thesis is eligible for the MAU research catalog and under which category/affiliation rule."
+      ]
+    },
+    {
+      "recordId": "doi:10.36253/jaeid-18344",
+      "verificationStatus": "PENDING_VERIFICATION",
+      "title": "Structure and Farmers' Woody Species Preference in Parkland Agroforestry in Womberima District, West Gojjam Zone, Amhara Region, Ethiopia",
+      "authors": ["Esubalew Molla"],
+      "researchType": "Journal article",
+      "institutionalAffiliationEvidence": "The publisher page confirms the article title, author, journal citation, DOI, and publication date. The existing collection metadata reports Department of Forestry, Mekdela Amba University based on OpenAlex, but this MAU affiliation was not confirmed in the inspected publisher-page text. Do not promote the third-party affiliation to verified without first-party affiliation evidence.",
+      "year": 2026,
+      "publicationDate": "2026-06-29",
+      "repositoryId": null,
+      "doi": "10.36253/jaeid-18344",
+      "journal": "Journal of Agriculture and Environment for International Development (JAEID)",
+      "publisher": "Firenze University Press",
+      "volume": "120",
+      "issue": "1",
+      "pages": "99-122",
+      "sourceUrls": [
+        "https://www.jaeid.it/index.php/jaeid/article/view/18344",
+        "https://www.jaeid.it/index.php/jaeid/article/download/18344/15087",
+        "https://api.crossref.org/works/10.36253/jaeid-18344",
+        "https://api.openalex.org/works/W7166591169"
+      ],
+      "pendingReasons": [
+        "The original publisher page and Crossref corroborate bibliographic details, but first-party MAU author affiliation evidence was not available in the inspected text.",
+        "Confirm the author’s institutional affiliation and any department, college, or campus directly with the publisher or Directorate before marking this record VERIFIED."
+      ]
+    },
+    {
+      "recordId": "mau-news:3556",
+      "verificationStatus": "PENDING_VERIFICATION",
+      "title": "3RD NATIONAL CONFERENCE SHAPING SUSTAINABLE FUTURE: SYNERGIES BETWEEN CONVERGING SCIENCES AND TECHNOLOGY",
+      "authors": [],
+      "researchType": "Official conference-news lead only; proceedings publication not established",
+      "institutionalAffiliationEvidence": "The page is published on the official MAU website and reports a university-hosted national research conference. It is evidence of the event, not of any individual paper's authorship, institutional affiliation, or publication as proceedings.",
+      "year": 2026,
+      "eventDatesAsReported": "The MAU homepage describes the conference as held February 7-8, 2026; the news post is dated February 11, 2026.",
+      "doi": null,
+      "repositoryId": null,
+      "journalOrPublisher": null,
+      "sourceUrls": [
+        "https://mkau.edu.et/wordpress_e/?p=3556",
+        "https://mkau.edu.et/"
+      ],
+      "pendingReasons": [
+        "The official news page reports conference presentations and selected papers but does not identify individual paper titles/authors or provide a proceedings publication, publisher, DOI, ISBN, or repository record.",
+        "Request the Directorate proceedings or program bibliography. Do not import the event itself as a paper or proceedings volume."
+      ]
+    }
+  ],
+  "databaseImportPerformed": false
+}

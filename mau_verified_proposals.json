@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "1.0",
+  "preparedAt": "2026-11-08",
+  "recordType": "research_proposal",
+  "verificationStatus": "VERIFIED",
+  "records": [],
+  "searchNotes": [
+    "No record-level MAU research proposal with an original source and documented MAU approval/authorship was located in the inspected sources.",
+    "The MAU Research and Publication Directorate page describes proposal review responsibilities but does not publish proposal records.",
+    "An empty verified list means no proposal was verified in this source review; it does not mean MAU has no proposals."
+  ],
+  "sourcesReviewed": [
+    "https://mkau.edu.et/",
+    "https://mkau.edu.et/wordpress_e/?page_id=2178",
+    "https://nadre.ethernet.edu.et/communities/mau-community/"
+  ],
+  "databaseImportPerformed": false
+}

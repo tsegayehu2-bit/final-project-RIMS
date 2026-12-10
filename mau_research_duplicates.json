@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0",
+  "previewStage": 1,
+  "generatedAt": "2026-11-06",
+  "duplicateCount": 0,
+  "duplicates": [],
+  "comparisonScope": {
+    "existingDatabase": {
+      "proposals": 0,
+      "projects": 0,
+      "publications": 0,
+      "researchers": 0,
+      "departments": 0,
+      "colleges": 0,
+      "campuses": 4
+    },
+    "screenedCandidateRecords": [
+      "nadre:24861",
+      "nadre:24863",
+      "doi:10.36253/jaeid-18344",
+      "doi:10.1186/s12870-026-09541-3"
+    ],
+    "method": [
+      "Normalized title comparison across screened candidates and available relevant database collections.",
+      "DOI and repository identifier comparison across screened candidates.",
+      "OpenAlex indexes and publisher/Crossref representations of the same DOI were consolidated as one canonical record, not counted as duplicate records."
+    ],
+    "limitations": [
+      "The NADRE community reports 78 records and OpenAlex reports 731 works in the institution-filtered works query (the institution page separately reports 736). Not all results from these source totals were individually screened, so this is not an exhaustive cross-source duplicate analysis."
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "1.0",
+  "preparedAt": "2026-11-08",
+  "recordType": "completed_institutional_research_project",
+  "verificationStatus": "VERIFIED",
+  "records": [],
+  "searchNotes": [
+    "No completed institutional research project/report with direct evidence of MAU project status, authorship, and completion was verified in the inspected sources.",
+    "The two NADRE items identified in the prior collection are repository theses with unspecified degree levels; they are retained as pending theses and are not classified as completed institutional projects.",
+    "An empty verified list means no completed project was verified in this source review; it does not establish that none exist."
+  ],
+  "sourcesReviewed": [
+    "https://mkau.edu.et/",
+    "https://mkau.edu.et/wordpress_e/?page_id=2178",
+    "https://nadre.ethernet.edu.et/communities/mau-community/"
+  ],
+  "databaseImportPerformed": false
+}

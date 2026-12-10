@@ -1,0 +1,42 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node scripts/startDev.js",
+    "start": "node server.js",
+    "test": "node --test tests/*.test.js",
+    "db:generate": "drizzle-kit generate --config=drizzle.config.js",
+    "db:migrate": "node scripts/migrateDatabase.js",
+    "migrate:mongodb": "node scripts/migrate-mongodb-to-postgres.js",
+    "create-admin": "node scripts/createAdmin.js",
+    "seed-reference": "node scripts/seedReferenceData.js",
+    "seed:demo-campuses": "node scripts/seedDemoCampuses.js",
+    "verify:campus-crud": "node scripts/verifyCampusCrud.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "drizzle-orm": "^0.45.4",
+    "exceljs": "^4.4.0",
+    "express": "^4.22.3",
+    "express-rate-limit": "^8.7.2",
+    "express-validator": "^7.3.2",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.5.0",
+    "nodemailer": "^10.3.1",
+    "pdfkit": "^0.20.2",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^0.31.11",
+    "mongodb": "^6.20.0"
+  }
+}
